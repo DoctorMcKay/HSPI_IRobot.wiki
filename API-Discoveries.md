@@ -16,6 +16,8 @@ For some insane reason, time-limited jobs are cloud-dependent. When the requeste
 
 As far as I can tell, nothing special happens when starting a time-limited job that you saved as a favorite. The app just sends the standard start command via the cloud MQTT broker, including the `favorite_id`. Assumption is that the cloud recognizes this command and enqueues the stop command. Untested. Unknown what happens if the favorite is deleted as the job is in progress.
 
+On May 23, 2022 a 15-minute favorited "clean everywhere" job was tested on a Roomba i7 via the official app and 22 minutes elapsed without the robot going back to the base.
+
 ### Ad-Hoc Time-Limited Jobs
 
 The app saves a new favorite named `_mission_init_config_:BLID:` with `hidden: true` containing the command that's being sent, then starts it normally via MQTT.
