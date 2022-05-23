@@ -2,7 +2,7 @@
 
 `GET /dev/v1/user/favorites`
 
-`PUT /dev/v1/user/favorites/:favorite_id`
+`PUT/DELETE /dev/v1/user/favorites/:favorite_id`
 
 # Complex Jobs
 
