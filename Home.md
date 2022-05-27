@@ -20,6 +20,8 @@ the robot directly over the local network.
 
 - [Setup](Setup)
 - [Using Your Robot in HS4](HS4-Device)
+- [Favorite Jobs](Favorite-Jobs) (room-specific cleaning)
+- [HS4 Events](HS4-Events)
 
 ## Other Considerations
 
