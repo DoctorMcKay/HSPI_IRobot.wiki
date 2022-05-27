@@ -1,5 +1,3 @@
-# Using Your Robot in HS4
-
 Once your robot is set up in HS4, you'll find a new device created for it along with a few different device features.
 
 [[/images/i7_device.png]]

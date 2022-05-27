@@ -1,5 +1,3 @@
-# Favorite Jobs
-
 Introduced in version 2, it is possible to save specific cleaning jobs as "favorites" and recall them later using
 [HS4 events](HS4-Events#Action). HS4 favorites are distinct from favorites saved in the iRobot Home mobile app.
 

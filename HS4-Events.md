@@ -1,5 +1,3 @@
-# HS4 Events
-
 As of version 2, the iRobot plugin registers triggers and actions for use with HS4 events.
 
 ## Trigger
