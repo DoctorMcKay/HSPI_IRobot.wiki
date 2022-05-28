@@ -40,7 +40,8 @@ These robots are confirmed not to keep their LEDs on:
 - i series
 - Braava jet m series
 
-This is harmless, but it will drain the robot's battery more quickly when it's left off the home base.
+This is harmless, but it will drain the robot's battery more quickly when it's left off the home base. No increase in
+power draw was observed when on the charging dock as a result of this behavior.
 
 ### Robot IP Addresses
 
