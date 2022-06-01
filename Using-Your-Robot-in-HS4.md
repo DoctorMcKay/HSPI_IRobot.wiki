@@ -63,6 +63,8 @@ A few controls are available on the "Status" feature.
   - This only works if the robot's status is presently "Job Paused"
 - **Abort Job** - Immediately cancels an ongoing job. You won't be able to resume the job later.
   - This only works if the robot's status is presently "Cleaning", "Job Paused", "Returning To Home Base", or "Mapping Run"
+  - If your robot supports Clean Map reports, then after aborting a job the robot won't respond to any further commands
+    until it finishes saving its Clean Map.
 - **Return To Home Base** - Sends the robot back to its home base dock.
   - This only works if the robot's status is presently "Job Paused" or "Off Base"
   - To send a robot back to its home base in the middle of a job, you must first pause or abort the job
