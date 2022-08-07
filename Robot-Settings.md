@@ -32,7 +32,7 @@ will beep.
 
 On robots that support the clean base (i, j, and s series), it is possible to disable the clean base's auto-empty feature in the robot,
 although there is no way to configure this from the official iRobot app. As of version 5, you can configure this from the robot's device
-page in HS4 on the iRobot tab, or by using [HS4 events](./HS4-Events.md#change-robot-setting).
+page in HS4 on the iRobot tab, or by [using HS4 events](./HS4-Events#change-robot-setting).
 
 If disabled, the robot will not automatically empty itself on the clean base at the end of a job. Presumably, the robot will also not
 attempt to empty itself in the middle of a job if it becomes full, at which point your "Bin full behavior" setting would take effect,
