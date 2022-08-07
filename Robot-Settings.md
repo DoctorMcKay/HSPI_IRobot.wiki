@@ -39,3 +39,5 @@ attempt to empty itself in the middle of a job if it becomes full, at which poin
 although this has not been confirmed. Additionally, the "Empty Bin" button will not be available in the official iRobot mobile app
 when the robot is on its base, although the "Empty Bin" button within HS4 will remain functional, and also it remains possible to
 press the physical home button on the robot while it's docked to initiate bin emptying.
+
+You will not hear a beep from the robot when changing this setting, as you would when changing any other setting.
